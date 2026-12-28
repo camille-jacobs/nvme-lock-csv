@@ -1,0 +1,1 @@
+Scans a directory glob for package lock manifests alongside NVMe SMART logs, trims output to a max-lines cap, and writes sorted CSV rows.
